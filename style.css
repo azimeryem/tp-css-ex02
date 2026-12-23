@@ -1,0 +1,18 @@
+.div{
+  width: 320px;
+  padding: 12px;
+  margin: 8px;
+  color: white;
+}
+.nom{
+  background-color: grey;
+}
+.hexa{
+  background-color: #e0f0f7;
+}
+.rgb{
+  background-color: rgb(231, 76, 60);
+}
+.rbga{
+  background-color: rgba(231, 76, 60, 0.3);
+}
